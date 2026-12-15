@@ -40,8 +40,9 @@ et attends.
 
 1. list_organizations. Aucune organisation : demande à la personne d'en créer une sur
    https://supabase.com/dashboard (bouton « New organization », plan Free), puis recommence.
-2. Coût : get_cost (type project) puis confirm_cost ; le plan Free coûte 0. Si le compte a
-   déjà 2 projets gratuits actifs (le maximum en gratuit), dis-le et demande quoi faire.
+2. Coût : si create_project demande une confirmation de coût, utilise get_cost (type project)
+   puis confirm_cost ; le plan Free coûte 0. Si le compte a déjà 2 projets gratuits actifs
+   (le maximum en gratuit), dis-le et demande quoi faire.
 3. create_project : nom « Objectif emploi », région `eu-west-3` (Paris).
    Attends que get_project indique ACTIVE_HEALTHY (vérifie toutes les 30 secondes).
 4. apply_migration avec tout le contenu de `installation/schema.sql`.
@@ -105,8 +106,8 @@ Donne-lui ces liens, un par un :
    d'accueil » ; Android : Chrome, menu, « Ajouter à l'écran d'accueil »).
 2. À la première connexion, l'appli ouvre le formulaire de départ (coordonnées, villes,
    postes visés, conditions, parcours, disponibilité). Quand il est rempli, la première
-   Recherche organise ses métiers et commence à chercher. Propose de lancer la Recherche
-   tout de suite (fire de la tâche) plutôt que d'attendre l'heure prévue.
+   Recherche organise ses métiers et commence à chercher. Propose de lancer la tâche Recherche
+   une fois tout de suite plutôt que d'attendre l'heure prévue.
 3. Une fois les postes visés connus, aide-la à créer ses alertes e-mail (France Travail,
    HelloWork, Indeed, LinkedIn, Welcome to the Jungle…) avec ses postes et ses villes :
    ce sont les offres les plus fraîches que la Recherche lit.
