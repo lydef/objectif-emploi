@@ -1,0 +1,21 @@
+{
+ "titre": "Préparateur de commandes",
+ "sousTitre": "Logistique et préparation en entrepôt",
+ "profil": "Habitué au rythme d’un entrepôt et au travail en équipe, je prépare les commandes avec soin et je respecte les délais. Je cherche un poste où la fiabilité compte.",
+ "competences": ["Préparation de commandes", "Contrôle qualité", "Gestion des stocks", "Inventaires", "Lecture de bons de livraison", "Respect des consignes de sécurité", "Travail en équipe"],
+ "qualites": ["Fiabilité", "Ponctualité", "Rigueur", "Esprit d’équipe", "Endurance"],
+ "puces": {
+  "0": ["Préparation des commandes à partir des bons de préparation.", "Inventaires et rangement des réserves.", "Contrôle des colis avant expédition."]
+ },
+ "lettre": {
+  "etablissement": "Entrepôt Exemple",
+  "destinataire": ["Service recrutement", "31000 Toulouse"],
+  "objet": "Candidature – Préparateur de commandes",
+  "paragraphes": [
+   "Votre annonce pour un poste de préparateur de commandes à Toulouse a retenu mon attention : c’est un métier que je connais et que j’aime pour son côté concret.",
+   "Ces dernières années, j’ai préparé des commandes dans un entrepôt où le volume variait beaucoup selon les saisons. J’ai appris à garder le même soin quand le rythme accélère.",
+   "Je participe aussi aux inventaires et au rangement des réserves. Je sais qu’un stock bien tenu fait gagner du temps à toute l’équipe.",
+   "Je serais heureux d’en parler avec vous lors d’un entretien, au moment qui vous convient."
+  ]
+ }
+}
