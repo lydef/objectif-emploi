@@ -35,7 +35,9 @@ Table `public.emploi_docs` (path, col, data jsonb). Collections : `offres`, `vue
 recruteurs), `journal`, `bilans`, et `config/` : `profil` (identité, `regles` = critères
 avec `zones` [{ville, cp, dep, lat, lon, trajetMax}], `parcours`, `depart`), `reglages`
 (pause, notifs, `passages` = heures des tâches), `metiers` (familles et métiers),
-`documents` (pièces, dossier Drive), `etat` (dernier passage, sources).
+`documents` (pièces, dossier Drive `dossierCandidaturesId`, `photoDriveId` = la photo du CV :
+la personne t'envoie sa photo, tu la ranges dans son Drive et tu écris son id ici),
+`etat` (dernier passage, sources).
 Ce que fait la personne est marqué `par: "Moi"` ; Claude écrit `par: "Claude"`.
 
 Les tâches planifiées lisent et écrivent ces mêmes champs : si tu ajoutes ou renommes
