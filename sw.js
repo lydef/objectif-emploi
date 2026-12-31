@@ -1,8 +1,8 @@
 /* Objectif emploi : lecture sans réseau.
    Les fichiers de l'appli passent par le réseau d'abord (toujours à jour), avec une copie de secours.
    Les données Supabase ne passent jamais par ici : leur copie locale est gérée par js/store.js. */
-const CACHE = 'objectif-emploi-2026-12-15';
-const SHELL = ['./', './index.html', './css/base.css', './css/extra.css?v=31', './js/icons.js?v=6', './js/supabase-2.45.4.js', './js/config.js?v=1', './js/store.js?v=5', './js/app.js?v=29', './manifest.webmanifest', './favicon.svg', './img/bandeau.webp', './img/menu.webp', './fonts/Lato-Regular.ttf', './fonts/Lato-Bold.ttf', './fonts/Lato-Italic.ttf', './fonts/PlayfairDisplay-Regular.ttf', './pwa/icon-192.png'];
+const CACHE = 'objectif-emploi-2026-12-31';
+const SHELL = ['./', './index.html', './css/base.css', './css/extra.css?v=31', './js/icons.js?v=6', './js/supabase-2.45.4.js', './js/config.js?v=2', './js/store.js?v=5', './js/app.js?v=29', './manifest.webmanifest', './favicon.svg', './img/bandeau.webp', './img/menu.webp', './fonts/Lato-Regular.ttf', './fonts/Lato-Bold.ttf', './fonts/Lato-Italic.ttf', './fonts/PlayfairDisplay-Regular.ttf', './pwa/icon-192.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => Promise.all(SHELL.map(u => fetch(u, { cache: 'no-cache' }).then(r => r.ok && c.put(u, r)).catch(() => {})))).then(() => self.skipWaiting()));
 });
